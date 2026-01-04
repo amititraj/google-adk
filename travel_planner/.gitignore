@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files (do NOT commit secrets)
+.env
+.env.*
+
+# Logs
+log/
+*.log
+
+# Database
+*.sqlite3
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Misc
+*.pyc
+*.pyo
+*.pyd
+# Python virtual env
+.venv/
+env/
+
+# Environment files
+.env
+.env.*
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+log/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/

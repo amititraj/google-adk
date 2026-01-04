@@ -1,0 +1,33 @@
+# Ignore environment files
+.env
+.env.*
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+log/
+*.log
+
+# Virtual environments
+venv/
+.venv/
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Test and build artifacts
+.pytest_cache/
+coverage/
+.coverage
+dist/
+build/
+
+# Other
+secrets.json
